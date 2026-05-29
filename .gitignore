@@ -1,0 +1,13 @@
+.DS_Store
+build/
+logs/
+*.o
+*.out
+*.err
+*.bin
+*.sqlite
+*.nsys-rep
+cuda/convolution_cuda
+openmp/convolution_omp
+mpi/convolution_mpi
+serial/convolution_serial
